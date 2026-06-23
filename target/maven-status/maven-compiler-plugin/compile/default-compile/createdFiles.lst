@@ -1,0 +1,9 @@
+it/universita/giocomatch3/App.class
+it/universita/giocomatch3/modello/Cella.class
+it/universita/giocomatch3/utilita/Costanti.class
+it/universita/giocomatch3/vista/GiocoPrincipale.class
+it/universita/giocomatch3/modello/Griglia.class
+it/universita/giocomatch3/vista/CellaAnimata.class
+it/universita/giocomatch3/vista/GiocoPrincipale$1.class
+it/universita/giocomatch3/vista/AvvioDesktop.class
+it/universita/giocomatch3/controllo/GestoreGioco.class

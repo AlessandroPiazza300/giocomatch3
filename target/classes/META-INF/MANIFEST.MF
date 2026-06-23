@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Build-Jdk-Spec: 21
+Main-Class: it.universita.giocomatch3.vista.AvvioDesktop
+Created-By: Maven Integration for Eclipse
+
